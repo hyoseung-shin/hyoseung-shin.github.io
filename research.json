@@ -116,6 +116,26 @@
   },
   "conference": [
     {
+      "id": "c-2026-cor7",
+      "title": "라이브 스트리밍 환경에서 LL-HLS, WebRTC 및 MoQ 기술 간 지연 시간과 재생  안정성 성능에 대한 비교 분석 ",
+      "authors": [
+        "박세희",
+        "신효승",
+        "서광덕"
+      ],
+      "venue": "한국방송미디어공학회 동계학술대회",
+      "info": "Pyeongchang (Korea) | Feb",
+      "year": 2027,
+      "image": "",
+      "links": [
+        {
+          "name": "paper",
+          "url": "./conference/img/라이브_스트리밍_환경에서_LL-HLS,_WebRTC_및_MoQ_기술_간_지연_시간과_재생_안정성_성능에_대한_비교_분석_.pdf"
+        }
+      ],
+      "selected": false
+    },
+    {
       "id": "c-2026-c52b",
       "title": "Object Size-Aware Adaptive Scale Adjustment for RD-Curve Stabilization under Tool Interaction in VCM",
       "authors": [
