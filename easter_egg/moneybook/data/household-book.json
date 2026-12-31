@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:52:34.184Z",
+ "exportedAt": "2026-12-31T04:53:37.353Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -10,11 +10,11 @@
     "name": "HeyYoung카드"
    },
    {
-    "bank": "",
+    "bank": "국민은행",
     "name": "노리1"
    },
    {
-    "bank": "",
+    "bank": "국민인행",
     "name": "노리2"
    },
    {
@@ -84,7 +84,8 @@
     "세금"
    ],
    "미분류": [
-    "미분류"
+    "미분류",
+    "잔액조정"
    ]
   },
   "incCats": {
@@ -7980,6 +7981,17 @@
      "cat": "주수입",
      "sub": "급여",
      "src": "capture"
+    },
+    {
+     "id": "myb3983j21vpq",
+     "t": "e",
+     "d": "2026-12-31",
+     "memo": "잔액 조정",
+     "amt": 7531,
+     "acc": "노리1",
+     "cat": "미분류",
+     "sub": "잔액조정",
+     "src": "adjust"
     }
    ]
   }
