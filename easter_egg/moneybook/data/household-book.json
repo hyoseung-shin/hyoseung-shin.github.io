@@ -1,12 +1,12 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:54:38.776Z",
+ "exportedAt": "2026-12-31T04:56:06.537Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
    {
-    "bank": "",
+    "bank": "신한은행",
     "name": "HeyYoung카드"
    },
    {
@@ -106,7 +106,8 @@
     "전월이월"
    ],
    "미분류": [
-    "미분류"
+    "미분류",
+    "잔액조정"
    ]
   },
   "rules": [
@@ -8011,6 +8012,39 @@
      "memo": "잔액 조정",
      "amt": 43463,
      "acc": "나라사랑우대통장",
+     "cat": "미분류",
+     "sub": "잔액조정",
+     "src": "adjust"
+    },
+    {
+     "id": "myb3arreuvw9i",
+     "t": "i",
+     "d": "2026-12-31",
+     "memo": "잔액 조정",
+     "amt": 200000,
+     "acc": "주택청약 종합저축",
+     "cat": "미분류",
+     "sub": "잔액조정",
+     "src": "adjust"
+    },
+    {
+     "id": "myb3bc02rjh82",
+     "t": "e",
+     "d": "2026-12-31",
+     "memo": "어웨이크비 - 커피",
+     "amt": 2800,
+     "acc": "HeyYoung카드",
+     "cat": "식비",
+     "sub": "커피/음료",
+     "src": "manual"
+    },
+    {
+     "id": "myb3bpxgsrqcj",
+     "t": "i",
+     "d": "2026-12-31",
+     "memo": "잔액 조정",
+     "amt": 216398,
+     "acc": "HeyYoung카드",
      "cat": "미분류",
      "sub": "잔액조정",
      "src": "adjust"
