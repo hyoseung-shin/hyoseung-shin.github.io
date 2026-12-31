@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:50:10.435Z",
+ "exportedAt": "2026-12-31T04:52:34.184Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -7606,6 +7606,17 @@
      "src": "capture"
     },
     {
+     "id": "myb380xebq50e",
+     "t": "i",
+     "d": "2026-12-17",
+     "memo": "대학원 장학금",
+     "amt": 1318200,
+     "acc": "노리2",
+     "cat": "부수입",
+     "sub": "장학금",
+     "src": "manual"
+    },
+    {
      "id": "myb24h213dlu5",
      "t": "e",
      "d": "2026-12-18",
@@ -7725,6 +7736,17 @@
      "cat": "용돈/기타",
      "sub": "구독료",
      "src": "capture"
+    },
+    {
+     "id": "myb352wi4cohz",
+     "t": "i",
+     "d": "2026-12-24",
+     "memo": "KB체크할인",
+     "amt": 811,
+     "acc": "노리2",
+     "cat": "부수입",
+     "sub": "이자/배당금",
+     "src": "manual"
     },
     {
      "id": "myb2ro19do0p1",
