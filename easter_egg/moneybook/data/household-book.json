@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:36:06.430Z",
+ "exportedAt": "2026-12-31T04:37:26.068Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -7504,6 +7504,17 @@
      "src": "capture"
     },
     {
+     "id": "myb2ncdoskpl1",
+     "t": "e",
+     "d": "2026-12-21",
+     "memo": "연택 (노리1)",
+     "amt": 5000,
+     "acc": "노리1",
+     "cat": "교통/차량",
+     "sub": "대중교통비",
+     "src": "manual"
+    },
+    {
      "id": "myb24h22svt00",
      "t": "e",
      "d": "2026-12-24",
@@ -7513,6 +7524,50 @@
      "cat": "교통/차량",
      "sub": "대중교통비",
      "src": "capture"
+    },
+    {
+     "id": "myb2nj9i1hdcu",
+     "t": "e",
+     "d": "2026-12-28",
+     "memo": "연택 (노리1)",
+     "amt": 2000,
+     "acc": "노리1",
+     "cat": "교통/차량",
+     "sub": "대중교통비",
+     "src": "manual"
+    },
+    {
+     "id": "myb2ok80xbsb0",
+     "t": "e",
+     "d": "2026-12-28",
+     "memo": "어웨이크비 - 커피",
+     "amt": 2800,
+     "acc": "노리1",
+     "cat": "식비",
+     "sub": "커피/음료",
+     "src": "manual"
+    },
+    {
+     "id": "myb2no3slb0gb",
+     "t": "e",
+     "d": "2026-12-29",
+     "memo": "연택 (노리1)",
+     "amt": 2000,
+     "acc": "노리1",
+     "cat": "교통/차량",
+     "sub": "대중교통비",
+     "src": "manual"
+    },
+    {
+     "id": "myb2nu9m9mj4t",
+     "t": "e",
+     "d": "2026-12-30",
+     "memo": "연택 (노리1)",
+     "amt": 2000,
+     "acc": "노리1",
+     "cat": "교통/차량",
+     "sub": "대중교통비",
+     "src": "manual"
     },
     {
      "id": "myb24h21o7i8y",
@@ -7603,6 +7658,17 @@
      "sub": "이체",
      "src": "capture",
      "to": "HeyYoung카드"
+    },
+    {
+     "id": "myb2o1jdd1jbr",
+     "t": "e",
+     "d": "2026-12-31",
+     "memo": "연택 (노리1)",
+     "amt": 2000,
+     "acc": "노리1",
+     "cat": "교통/차량",
+     "sub": "대중교통비",
+     "src": "manual"
     }
    ]
   }
