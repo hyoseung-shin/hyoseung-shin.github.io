@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:40:52.540Z",
+ "exportedAt": "2026-12-31T04:41:53.374Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -7523,6 +7523,17 @@
      "acc": "노리1",
      "cat": "교통/차량",
      "sub": "대중교통비",
+     "src": "manual"
+    },
+    {
+     "id": "myb2u8uszan4u",
+     "t": "e",
+     "d": "2026-12-23",
+     "memo": "경주 학회 정산 (저녁 식사 1회, 역 왕복 택시비, 편의점)",
+     "amt": 40566,
+     "acc": "노리1",
+     "cat": "교육",
+     "sub": "연구실",
      "src": "manual"
     },
     {
