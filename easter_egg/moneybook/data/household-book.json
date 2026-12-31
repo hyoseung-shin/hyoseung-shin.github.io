@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:32:25.196Z",
+ "exportedAt": "2026-12-31T04:35:05.105Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -7502,6 +7502,17 @@
      "cat": "교통/차량",
      "sub": "대중교통비",
      "src": "capture"
+    },
+    {
+     "id": "myb2ljg4pae26",
+     "t": "e",
+     "d": "2026-12-21",
+     "memo": "연택 (노리1)",
+     "amt": 5000,
+     "acc": "HeyYoung카드",
+     "cat": "교통/차량",
+     "sub": "대중교통비",
+     "src": "manual"
     },
     {
      "id": "myb24h22svt00",
