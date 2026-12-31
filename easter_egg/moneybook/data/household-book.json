@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:47:42.290Z",
+ "exportedAt": "2026-12-31T04:49:08.727Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -7573,6 +7573,17 @@
      "src": "capture"
     },
     {
+     "id": "myb33mea2ki0i",
+     "t": "i",
+     "d": "2026-12-16",
+     "memo": "KB체크할인",
+     "amt": 733,
+     "acc": "노리2",
+     "cat": "부수입",
+     "sub": "이자/배당금",
+     "src": "manual"
+    },
+    {
      "id": "myb24h21r12xj",
      "t": "e",
      "d": "2026-12-17",
@@ -7724,6 +7735,17 @@
      "acc": "노리1",
      "cat": "생활용품",
      "sub": "주방/욕실",
+     "src": "manual"
+    },
+    {
+     "id": "myb3301u4ln53",
+     "t": "e",
+     "d": "2026-12-25",
+     "memo": "무신사 - 더플백 구매",
+     "amt": 36650,
+     "acc": "노리2",
+     "cat": "의복/미용",
+     "sub": "의류비",
      "src": "manual"
     },
     {
