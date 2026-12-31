@@ -1,7 +1,7 @@
 {
  "app": "household-book",
  "version": 1,
- "exportedAt": "2026-12-31T04:37:26.068Z",
+ "exportedAt": "2026-12-31T04:39:18.657Z",
  "settings": {
   "ownerName": "신효승",
   "accounts": [
@@ -7526,6 +7526,28 @@
      "src": "capture"
     },
     {
+     "id": "myb2qz2nvaz7u",
+     "t": "e",
+     "d": "2026-12-26",
+     "memo": "민재형한테 밥사기",
+     "amt": 73400,
+     "acc": "노리1",
+     "cat": "식비",
+     "sub": "술/유흥",
+     "src": "manual"
+    },
+    {
+     "id": "myb2ps5fqfxnt",
+     "t": "e",
+     "d": "2026-12-27",
+     "memo": "아쿠아워시 (이불빨래)",
+     "amt": 10000,
+     "acc": "노리1",
+     "cat": "의복/미용",
+     "sub": "세탁수선비",
+     "src": "manual"
+    },
+    {
      "id": "myb2nj9i1hdcu",
      "t": "e",
      "d": "2026-12-28",
@@ -7567,6 +7589,17 @@
      "acc": "노리1",
      "cat": "교통/차량",
      "sub": "대중교통비",
+     "src": "manual"
+    },
+    {
+     "id": "myb2orf6crvb3",
+     "t": "e",
+     "d": "2026-12-30",
+     "memo": "어웨이크비 - 커피",
+     "amt": 2800,
+     "acc": "노리1",
+     "cat": "식비",
+     "sub": "커피/음료",
      "src": "manual"
     },
     {
